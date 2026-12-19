@@ -102,8 +102,6 @@ Analysis of an HR dataset of **17,414 employees** (Internshala capstone, **88% s
 
 Want the full picture? 👉 **[View my resume](./Jewel_Hossain_Resume_Final.pdf)**
 
-*(Tip: upload `Jewel_Hossain_Resume_Final.pdf` to this repo, or replace the link above with a hosted URL.)*
-
 ---
 
 ## 🤝 Let's Connect
